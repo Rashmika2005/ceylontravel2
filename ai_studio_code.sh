@@ -1,0 +1,1 @@
+ReferenceError: __dirname is not defined in ES module scope
